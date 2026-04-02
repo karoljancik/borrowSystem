@@ -1,0 +1,17 @@
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Infrastructure.deps.json
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Infrastructure.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Infrastructure.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Application.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Domain.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Application.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\bin\Debug\net10.0\AssetBorrowingSystem.Domain.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBor.287D33EE.Up2Date
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\refint\AssetBorrowingSystem.Infrastructure.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\AssetBorrowingSystem.Infrastructure.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Infrastructure\obj\Debug\net10.0\ref\AssetBorrowingSystem.Infrastructure.dll

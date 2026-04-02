@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: assetborrowing-sql
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Your_password123
+    ports:
+      - "1434:1433"
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: assetborrowing-api
+    ports:
+      - "8088:8080"
+    depends_on:
+      - sqlserver
+    environment:
+        # Override connection string to point to the sqlserver service within the compose network
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=AssetBorrowingDB;User Id=sa;Password=Your_password123;TrustServerCertificate=True;
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080

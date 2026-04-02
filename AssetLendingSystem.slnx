@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AssetBorrowingSystem.Api/AssetBorrowingSystem.Api.csproj" />
+    <Project Path="src/AssetBorrowingSystem.Application/AssetBorrowingSystem.Application.csproj" />
+    <Project Path="src/AssetBorrowingSystem.Domain/AssetBorrowingSystem.Domain.csproj" />
+    <Project Path="src/AssetBorrowingSystem.Infrastructure/AssetBorrowingSystem.Infrastructure.csproj" />
+    <Project Path="src/AssetBorrowingSystem.Tests/AssetBorrowingSystem.Tests.csproj" />
+  </Folder>
+  <Project Path="AssetBorrowingSystem.Api/AssetBorrowingSystem.Api.csproj" />
+  <Project Path="AssetBorrowingSystem.Application/AssetBorrowingSystem.Application.csproj" />
+  <Project Path="AssetBorrowingSystem.Domain/AssetBorrowingSystem.Domain.csproj" />
+  <Project Path="AssetBorrowingSystem.Infrastructure/AssetBorrowingSystem.Infrastructure.csproj" />
+  <Project Path="AssetBorrowingSystem.Tests/AssetBorrowingSystem.Tests.csproj" />
+</Solution>

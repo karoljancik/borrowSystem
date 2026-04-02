@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\bin\Debug\net10.0\AssetBorrowingSystem.Application.deps.json
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\bin\Debug\net10.0\AssetBorrowingSystem.Application.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\bin\Debug\net10.0\AssetBorrowingSystem.Application.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\bin\Debug\net10.0\AssetBorrowingSystem.Domain.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\bin\Debug\net10.0\AssetBorrowingSystem.Domain.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBor.4EF7B4A5.Up2Date
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\refint\AssetBorrowingSystem.Application.dll
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\AssetBorrowingSystem.Application.pdb
+C:\Users\Administrator\Desktop\zadabnieVSag\AssetBorrowingSystem.Application\obj\Debug\net10.0\ref\AssetBorrowingSystem.Application.dll
